@@ -15,3 +15,6 @@ node_modules
 package-lock.json
 spotify-config.json
 .DS_Store
+
+spotify-mcp-server/
+spotify-config.json
