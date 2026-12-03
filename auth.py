@@ -17,7 +17,7 @@ ENV_PATH = ROOT / ".env"
 
 AUTH_URL = "https://accounts.spotify.com/authorize"
 TOKEN_URL = "https://accounts.spotify.com/api/token"
-SCOPES = "user-read-playback-state user-read-currently-playing"
+SCOPES = "user-read-playback-state user-read-currently-playing user-modify-playback-state"
 
 
 def load_credentials() -> tuple[dict, str, str, str]:
